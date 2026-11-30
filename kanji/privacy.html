@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칸지파크 개인정보처리방침</title>
+<meta name="description" content="칸지파크 앱의 개인정보처리방침">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../">nick park app</a>
+    <nav><a href="./">칸지파크</a></nav>
+  </div>
+</header>
+
+<main class="wrap narrow doc">
+  <h1>칸지파크 개인정보처리방침</h1>
+  <p class="small">시행일: 2026년 11월 30일</p>
+
+  <p>nick park app(이하 "제작자")은 안드로이드 앱 칸지파크(패키지 이름 com.nickparkapp.kanji, 이하 "앱")를 제공하면서 아래와 같이 정보를 처리합니다.</p>
+
+  <h2>1. 요약</h2>
+  <ul>
+    <li>앱은 회원 가입을 받지 않습니다. 이름, 이메일, 전화번호, 위치, 연락처, 사진을 수집하지 않습니다.</li>
+    <li>학습 기록(배운 한자와 단어, 복습 일정, 북마크, 게임 기록)은 기기에 저장합니다.</li>
+    <li>열쇠와 잠금 해제 상태 등 일부 정보는 무작위로 만든 번호와 함께 서버에 저장합니다.</li>
+    <li>광고, 사용 통계, 오류 보고를 위해 Google의 서비스를 사용하며, 이 과정에서 광고 ID와 기기 정보가 Google에 전달됩니다.</li>
+  </ul>
+
+  <h2>2. 처리하는 정보와 목적</h2>
+  <div class="scroll">
+  <table>
+    <tr><th>정보</th><th>목적</th><th>저장 위치</th></tr>
+    <tr><td>학습 기록, 복습 일정, 북마크, 게임 기록, 앱 설정</td><td>학습 진행과 복습 제공</td><td>기기</td></tr>
+    <tr><td>사용자 번호(앱이 무작위로 만든 번호), 익명 계정 식별자</td><td>아래 서버 저장 정보를 구분</td><td>서버(Firebase)</td></tr>
+    <tr><td>열쇠 수, 잠금 해제한 한자 목록, 받은 배지, 배운 한자·단어의 수, 목표 등급, 앱 버전, 저장 시각</td><td>열쇠와 잠금 해제 상태의 보관, 부정 사용 확인, 서비스 개선</td><td>서버(Firebase)</td></tr>
+    <tr><td>광고 시청으로 열쇠를 받은 기록(받은 수, 잔여 수, 시각)</td><td>보상 지급 확인</td><td>서버(Firebase)</td></tr>
+    <tr><td>광고 ID, 기기 종류, OS 버전, 언어, IP 주소, 광고 노출·클릭 정보</td><td>광고 제공과 측정</td><td>Google(AdMob)</td></tr>
+    <tr><td>앱 사용 통계(화면 조회, 사용 시간 등), 앱 인스턴스 식별자, 기기 정보</td><td>사용 현황 파악과 개선</td><td>Google(Firebase Analytics)</td></tr>
+    <tr><td>오류 발생 시의 기록(오류 내용, 기기 종류, OS 버전, 발생 시각)</td><td>오류 수정</td><td>Google(Firebase Crashlytics)</td></tr>
+  </table>
+  </div>
+  <p>사용자 번호와 익명 계정 식별자는 이름이나 연락처와 연결되지 않습니다. 앱 설정 화면 맨 아래에서 자신의 사용자 번호를 확인할 수 있습니다.</p>
+
+  <h2>3. 앱이 요청하는 권한</h2>
+  <ul>
+    <li><strong>알림</strong>(선택): 오늘 배울 한자와 복습을 알려 줍니다. 알림 내용은 기기 안에서 만들어지며 서버로 보내지 않습니다. 허용하지 않아도 앱을 쓸 수 있습니다.</li>
+  </ul>
+
+  <h2>4. 제3자 제공과 처리 위탁, 국외 이전</h2>
+  <p>제작자는 정보를 판매하지 않습니다. 앱은 아래 서비스를 사용하며, 이 서비스들이 처리하는 정보는 Google의 국외 서버(미국 등)에 저장될 수 있습니다.</p>
+  <div class="scroll">
+  <table>
+    <tr><th>받는 자</th><th>서비스</th><th>항목</th><th>안내</th></tr>
+    <tr><td>Google LLC</td><td>AdMob(광고)</td><td>광고 ID, 기기 정보, IP 주소, 광고 이용 정보</td><td><a href="https://policies.google.com/technologies/partner-sites" rel="noopener">Google의 정보 이용 안내</a></td></tr>
+    <tr><td>Google LLC</td><td>Firebase(Analytics, Crashlytics, Authentication, Cloud Firestore, Remote Config)</td><td>2항의 서버 저장 정보, 사용 통계, 오류 기록</td><td><a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase 개인정보 보호 안내</a></td></tr>
+  </table>
+  </div>
+  <p>이전은 앱을 사용하는 때에 네트워크를 통해 이루어집니다. Google의 처리 방식은 <a href="https://policies.google.com/privacy" rel="noopener">Google 개인정보처리방침</a>을 따릅니다.</p>
+
+  <h2>5. 광고</h2>
+  <p>앱은 Google AdMob의 광고를 보여 줍니다. Google은 광고 ID를 사용해 관심 기반 광고를 보여 줄 수 있습니다. 기기의 설정 &gt; Google &gt; 광고(또는 설정 &gt; 개인정보 보호 &gt; 광고)에서 광고 ID를 재설정하거나 삭제하면 맞춤 광고를 받지 않을 수 있습니다.</p>
+
+  <h2>6. 보관 기간과 삭제</h2>
+  <ul>
+    <li><strong>기기에 저장한 정보</strong>: 앱을 삭제하거나 기기 설정에서 앱 데이터를 지우면 함께 지워집니다. 기기의 Google 백업을 켜 두었다면 앱 데이터가 사용자의 Google 계정에 백업될 수 있으며, 이는 사용자의 기기 설정에 따릅니다.</li>
+    <li><strong>서버에 저장한 정보</strong>: 서비스를 제공하는 동안 보관하고, 삭제를 요청하면 지체 없이 지웁니다.</li>
+    <li><strong>Google이 처리하는 통계·오류·광고 정보</strong>: Google의 보관 정책에 따릅니다.</li>
+  </ul>
+  <p><strong>삭제 요청 방법</strong>: 앱 설정 화면 맨 아래의 사용자 번호를 적어 <a href="mailto:nickparkapp@gmail.com">nickparkapp@gmail.com</a>으로 보내 주세요. 해당 번호로 서버에 저장된 정보를 삭제합니다.</p>
+
+  <h2>7. 이용자의 권리</h2>
+  <p>이용자는 자신의 정보에 대해 열람, 정정, 삭제, 처리 정지를 요청할 수 있습니다. 위 이메일로 사용자 번호와 함께 요청해 주세요.</p>
+
+  <h2>8. 어린이</h2>
+  <p>앱은 만 14세 미만 어린이를 대상으로 하지 않으며, 어린이의 개인정보를 알면서 수집하지 않습니다.</p>
+
+  <h2>9. 안전 조치</h2>
+  <p>서버와의 통신은 암호화(HTTPS)되며, 서버에 저장한 정보는 해당 익명 계정만 접근할 수 있도록 접근 규칙을 두고 있습니다.</p>
+
+  <h2>10. 문의처</h2>
+  <p>제작자: nick park app<br>이메일: <a href="mailto:nickparkapp@gmail.com">nickparkapp@gmail.com</a></p>
+
+  <h2>11. 변경</h2>
+  <p>이 방침이 바뀌면 이 페이지에 게시하고 시행일을 고칩니다.</p>
+</main>
+
+<footer class="site">
+  <div class="wrap">© 2026 nick park app · <a href="./">칸지파크</a></div>
+</footer>
+</body>
+</html>
