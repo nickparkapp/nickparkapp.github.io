@@ -18,7 +18,7 @@
 
 <main class="wrap narrow doc">
   <h1>칸지파크 개인정보처리방침</h1>
-  <p class="small">시행일: 2026년 11월 30일</p>
+  <p class="small">시행일: 2026년 12월 9일</p>
 
   <p>nick park app(이하 "제작자")은 안드로이드 앱 칸지파크(패키지 이름 com.nickparkapp.kanji, 이하 "앱")를 제공하면서 아래와 같이 정보를 처리합니다.</p>
 
@@ -26,6 +26,7 @@
   <ul>
     <li>앱은 회원 가입을 받지 않습니다. 이름, 이메일, 전화번호, 위치, 연락처, 사진을 수집하지 않습니다.</li>
     <li>학습 기록(배운 한자와 단어, 복습 일정, 북마크, 게임 기록)은 기기에 저장합니다.</li>
+    <li>게임 세계 순위를 위해, 도전 모드의 게임별 최고 점수는 익명 계정 식별자와 함께 서버에 저장합니다.</li>
     <li>열쇠와 잠금 해제 상태 등 일부 정보는 무작위로 만든 번호와 함께 서버에 저장합니다.</li>
     <li>광고, 사용 통계, 오류 보고를 위해 Google의 서비스를 사용하며, 이 과정에서 광고 ID와 기기 정보가 Google에 전달됩니다.</li>
   </ul>
@@ -39,6 +40,8 @@
     <tr><td>열쇠 수, 잠금 해제한 한자 목록, 받은 스탬프, 배운 한자·단어의 수, 목표 등급, 앱 버전, 저장 시각</td><td>열쇠와 잠금 해제 상태의 보관, 부정 사용 확인, 서비스 개선</td><td>서버(Firebase)</td></tr>
     <tr><td>광고 시청으로 열쇠를 받은 기록(받은 수, 잔여 수, 시각)</td><td>보상 지급 확인</td><td>서버(Firebase)</td></tr>
     <tr><td>프로모션 코드 사용 기록(사용한 코드, 사용 시각, 사용자 번호)</td><td>코드의 중복 사용 방지</td><td>서버(Firebase)</td></tr>
+    <tr><td>게임 도전 모드의 게임별 최고 점수와 올린 시각 (익명 계정 식별자로 구분)</td><td>세계 순위 계산과 표시</td><td>서버(Firebase)</td></tr>
+    <tr><td>앱과 기기가 정상인지 확인한 결과(기기 무결성 확인 토큰)</td><td>서버의 부정 사용 방지</td><td>Google(Firebase App Check, Play Integrity)</td></tr>
     <tr><td>광고 ID, 기기 종류, OS 버전, 언어, IP 주소, 광고 노출·클릭 정보</td><td>광고 제공과 측정</td><td>Google(AdMob)</td></tr>
     <tr><td>앱 사용 통계(화면 조회, 사용 시간 등), 앱 인스턴스 식별자, 기기 정보</td><td>사용 현황 파악과 개선</td><td>Google(Firebase Analytics)</td></tr>
     <tr><td>오류 발생 시의 기록(오류 내용, 기기 종류, OS 버전, 발생 시각)</td><td>오류 수정</td><td>Google(Firebase Crashlytics)</td></tr>
@@ -57,7 +60,7 @@
   <table>
     <tr><th>받는 자</th><th>서비스</th><th>항목</th><th>안내</th></tr>
     <tr><td>Google LLC</td><td>AdMob(광고)</td><td>광고 ID, 기기 정보, IP 주소, 광고 이용 정보</td><td><a href="https://policies.google.com/technologies/partner-sites" rel="noopener">Google의 정보 이용 안내</a></td></tr>
-    <tr><td>Google LLC</td><td>Firebase(Analytics, Crashlytics, Authentication, Cloud Firestore, Remote Config)</td><td>2항의 서버 저장 정보, 사용 통계, 오류 기록</td><td><a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase 개인정보 보호 안내</a></td></tr>
+    <tr><td>Google LLC</td><td>Firebase(Analytics, Crashlytics, Authentication, Cloud Firestore, Remote Config, App Check)</td><td>2항의 서버 저장 정보, 사용 통계, 오류 기록, 기기 무결성 확인 결과</td><td><a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase 개인정보 보호 안내</a></td></tr>
   </table>
   </div>
   <p>이전은 앱을 사용하는 때에 네트워크를 통해 이루어집니다. Google의 처리 방식은 <a href="https://policies.google.com/privacy" rel="noopener">Google 개인정보처리방침</a>을 따릅니다.</p>
@@ -81,6 +84,7 @@
 
   <h2>9. 안전 조치</h2>
   <p>서버와의 통신은 암호화(HTTPS)되며, 서버에 저장한 정보는 해당 익명 계정만 접근할 수 있도록 접근 규칙을 두고 있습니다.</p>
+  <p>다만 게임 최고 점수는 순위를 계산하기 위해 앱의 다른 이용자 계정에서도 조회할 수 있습니다. 여기에는 점수, 올린 시각, 익명 계정 식별자만 들어 있으며, 앱은 다른 이용자의 점수나 식별자를 화면에 보여 주지 않고 자신의 순위만 보여 줍니다. 점수는 본인만 올릴 수 있습니다.</p>
 
   <h2>10. 문의처</h2>
   <p>제작자: nick park app<br>이메일: <a href="mailto:nickparkapp@gmail.com">nickparkapp@gmail.com</a></p>
