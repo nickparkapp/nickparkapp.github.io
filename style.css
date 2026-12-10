@@ -29,6 +29,22 @@
     --on-key: #311b00;
   }
 }
+/* 칸지파크 소개 페이지: 앱의 기본 테마(칸지네코)에 맞춘 밝은 색. 어두운 화면에서는 위의 어두운 색을 그대로 쓴다. */
+@media (prefers-color-scheme: light) {
+  body.neko {
+    --paper: #fdfbf5;
+    --paper-low: #f7f1e6;
+    --card: #ffffff;
+    --ink: #33241d;
+    --ink-soft: #6a574b;
+    --line: #b59985;
+    --teal: #12857a;
+    --teal-base: #0c6a61;
+    --green: #2f7d4f;
+    --green-soft: #dff3e4;
+    --key: #f7be3c;
+  }
+}
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body {
